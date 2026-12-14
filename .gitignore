@@ -28,5 +28,4 @@ Thumbs.db
 # Testing
 coverage/
 .nyc_output/
-.env
-.env.local
+config.bat
